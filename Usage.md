@@ -6,6 +6,7 @@ We will use the most basic scatter plot as an example. First, as shown in the fo
 
 ```python
 from pandas import DataFrame
+import numpy as np
 import grgr.ggplot2 as g
 
 x = np.arange(0, 10, 0.1)
