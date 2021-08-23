@@ -2,7 +2,7 @@
 
 # Basic usage
 
-We will use the most basic scatter plot as an example. First, as shown in the following code, `grgr` basically takes a data frame and visualizes it.
+We will use the most basic scatter plot as an example. First, as shown in the following code, `grgr` basically takes a dataframe and visualizes it.
 
 ```python
 from pandas import DataFrame
@@ -19,7 +19,7 @@ g.ggplot(df, g.aes("x", "y")) + \
     g.geom_point()
 ```
 
-As you can see, the usage is almost the same as `ggplot2`. The only difference is that the column name of the DataFrame is specified by a string. This is one of the differences from `ggplot2`.
+As you can see, the usage is almost the same as `ggplot2`. The only difference is that the column name of the datafrme is specified by a string. This is one of the differences from `ggplot2`.
 
 Of course, this is also the case when calling `aes` in `geom_*`.
 
